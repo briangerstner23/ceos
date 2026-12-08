@@ -1,4 +1,7 @@
-# Company EOS data — NEVER commit this.
+# Company EOS data — tracked on purpose: this is a PRIVATE copy, not a public fork.
+# Upstream (public) ignores data/. Never push this repo to a public remote.
+#
+# Original upstream note:
 #
 # Your accountability chart, scorecard, rocks, issues, and financials are
 # confidential. This repository is public, and so is every fork of it, so a
@@ -11,7 +14,7 @@
 # was a comment ASSERTING that data/ was excluded, with no matching rule anywhere
 # in the file — wording inherited from the private upstream repo, where data/ is
 # deliberately tracked. An assertion is not a rule.
-data/
+# data/   (disabled in this private copy so EOS data is versioned)
 
 # Session state (per-worktree, not shared)
 .claude-session/
